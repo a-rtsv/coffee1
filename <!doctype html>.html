@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Treat Coffee</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --coffee-50:#fbf6f1;
+      --coffee-100:#f2e4d8;
+      --coffee-800:#4a2c21;
+      --coffee-900:#2d1b12;
+    }
+
+    body{
+      font-family:'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--coffee-50);
+      color: var(--coffee-900);
+      line-height: 1.55;
+    }
+
+    *, *::before, *::after { animation:none !important; transition:none !important; }
+
+    section{ padding: 56px 0; }
+    .hero{ padding-top: 92px; }
+
+    .nav-min{
+      background: rgba(251,246,241,.96);
+      border-bottom: 1px solid var(--coffee-100);
+    }
+
+    .btn-coffee{
+      --bs-btn-color:#fff;
+      --bs-btn-bg:var(--coffee-800);
+      --bs-btn-border-color:var(--coffee-800);
+      --bs-btn-hover-color:#fff;
+      --bs-btn-hover-bg:var(--coffee-900);
+      --bs-btn-hover-border-color:var(--coffee-900);
+      border-radius: .9rem;
+    }
+
+    .block{
+      background:#fff;
+      border:1px solid var(--coffee-100);
+      border-radius: 1rem;
+      padding: 20px;
+    }
+
+    .muted{ color: var(--coffee-800); }
+
+    .hero-img{
+      border-radius: 1rem;
+      border: 1px solid var(--coffee-100);
+      overflow: hidden;
+    }
+
+    .trust-row{
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 992px){
+      .trust-row{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .trust-item{
+      border: 1px solid var(--coffee-100);
+      border-radius: .9rem;
+      padding: 12px 14px;
+      background: #fff;
+    }
+    .trust-title{ font-weight: 700; font-size: .95rem; margin-bottom: 2px; }
+    .trust-text{ font-size: .9rem; color: var(--coffee-800); margin: 0; }
+
+    .mini-photos img{
+      border-radius: .9rem;
+      border: 1px solid var(--coffee-100);
+      width: 100%;
+      height: 96px;
+      object-fit: cover;
+    }
+
+    section[id]{ scroll-margin-top: 92px; }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top nav-min">
+    <div class="container py-2">
+      <a class="navbar-brand fw-bold text-decoration-none" href="#hero" style="color:var(--coffee-900);">
+        Daily Treat
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
+              aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#menu" style="color:var(--coffee-900);">Меню</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reservation" style="color:var(--coffee-900);">Бронь</a></li>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-6">
+          <h1 class="display-5 fw-bold mb-3">Daily Treat Coffee</h1>
+          <p class="fs-5 muted mb-4">
+            Уютная кофейня в центре Таллина: свежая обжарка, десерты и спокойное место для работы или встреч.
+          </p>
+
+          <div class="d-flex flex-column flex-sm-row gap-2">
+            <a class="btn btn-coffee btn-lg px-4" href="#reservation">Забронировать столик</a>
+            <a class="btn btn-outline-dark btn-lg px-4" href="#menu" style="border-radius:.9rem;">Посмотреть меню</a>
+          </div>
+
+          <div class="mt-4 trust-row">
+            <div class="trust-item">
+              <div class="trust-title">Рейтинг</div>
+              <p class="trust-text">4.7 / 5 (200+ отзывов)</p>
+            </div>
+            <div class="trust-item">
+              <div class="trust-title">Адрес</div>
+              <p class="trust-text">Viru 12, Tallinn</p>
+            </div>
+            <div class="trust-item">
+              <div class="trust-title">Часы</div>
+              <p class="trust-text">Пн–Пт 07:00–22:00</p>
+            </div>
+            <div class="trust-item">
+              <div class="trust-title">Удобства</div>
+              <p class="trust-text">Wi-Fi • To-go • Оплата картой</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <div class="hero-img">
+            <img
+              src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+              alt="Интерьер кофейни"
+              class="img-fluid w-100"
+              style="aspect-ratio: 4/3; object-fit: cover;"
+            >
+          </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU (simple list + 1 supporting image) -->
+  <section id="menu">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-12 col-lg-7">
+          <div class="block">
+            <h2 class="h3 fw-bold mb-2">Меню</h2>
+            <p class="muted mb-4">Популярные позиции и цены:</p>
+
+            <div class="row g-3">
+              <div class="col-12">
+                <div class="d-flex justify-content-between border-bottom pb-2">
+                  <span>Флэт уайт</span><span class="fw-semibold">2 €</span>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="d-flex justify-content-between border-bottom pb-2">
+                  <span>Капучино</span><span class="fw-semibold">2 €</span>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="d-flex justify-content-between border-bottom pb-2">
+                  <span>Миндальный круассан</span><span class="fw-semibold">3 €</span>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="d-flex justify-content-between border-bottom pb-2">
+                  <span>Чизкейк Нью-Йорк</span><span class="fw-semibold">4 €</span>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="d-flex justify-content-between border-bottom pb-2">
+                  <span>Кофе + сэндвич</span><span class="fw-semibold">5 €</span>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="d-flex justify-content-between">
+                  <span>Комбо “Большой завтрак”</span><span class="fw-semibold">7 €</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 d-flex flex-column flex-sm-row gap-2">
+              <a class="btn btn-outline-dark px-4" href="#reservation" style="border-radius:.9rem;">Уточнить по телефону</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-5">
+          <img
+            src="https://images.unsplash.com/photo-1481833761820-0509d3217039?auto=format&fit=crop&w=1200&q=80"
+            alt="Кофе и выпечка"
+            class="img-fluid rounded-4"
+            style="border:1px solid var(--coffee-100);"
+          >
+          <p class="small muted mt-2 mb-0">Короткое меню упрощает выбор и ускоряет бронирование.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section id="reservation">
+    <div class="container" style="max-width: 760px;">
+      <div class="block">
+        <h2 class="h3 fw-bold mb-2">Бронирование</h2>
+        <p class="muted mb-4">Оставьте контакт — мы подтвердим бронь в ближайшее время.</p>
+
+        <form id="reservationForm">
+          <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <label class="form-label fw-semibold" for="name">Имя</label>
+              <input id="name" name="name" type="text" class="form-control form-control-lg rounded-4" placeholder="Иван" required>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label fw-semibold" for="phone">Телефон</label>
+              <input id="phone" name="phone" type="tel" class="form-control form-control-lg rounded-4" placeholder="+372 5555 5555" required>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label fw-semibold" for="datetime">Дата и время</label>
+              <input id="datetime" name="datetime" type="datetime-local" class="form-control form-control-lg rounded-4" required>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label fw-semibold" for="guests">Гости</label>
+              <select id="guests" name="guests" class="form-select form-select-lg rounded-4" required>
+                <option value="1">1 гость</option>
+                <option value="2">2 гостя</option>
+                <option value="3">3 гостя</option>
+                <option value="4+">4+ гостей</option>
+              </select>
+            </div>
+            <div class="col-12 pt-2">
+              <button type="submit" class="btn btn-coffee btn-lg w-100 py-3">Отправить</button>
+            </div>
+          </div>
+        </form>
+
+        <div id="reservationMsg" class="mt-3 small muted" style="display:none;">
+          Заявка отправлена. Мы свяжемся с вами для подтверждения.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4" style="background:var(--coffee-900); color:#fff;">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <div class="fw-semibold">Daily Treat Coffee</div>
+      <div class="small opacity-75">Viru 12, Tallinn · +372 5555 5555</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (function () {
+      const form = document.getElementById('reservationForm');
+      const msg = document.getElementById('reservationMsg');
+      if (!form || !msg) return;
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        msg.style.display = 'block';
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>
